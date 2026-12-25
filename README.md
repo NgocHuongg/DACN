@@ -38,5 +38,7 @@ pip install -r Code/requirements.txt
 ## Ghi chú về dữ liệu
 
 - Dữ liệu huấn luyện là các đồ thị FCG dạng CSV (nút, cạnh, thống kê) cùng tệp nhãn.
-- Tệp PE gốc của DikeDataset không đưa vào repo vì vượt giới hạn 100 MB mỗi tệp của GitHub. Tải theo hướng dẫn chính thức của bộ dữ liệu: https://github.com/iosifache/DikeDataset
+- Tệp PE gốc của DikeDataset không đưa vào repo vì vượt giới hạn 100 MB mỗi tệp của GitHub. Tải trực tiếp bản nén `Dataset.rar` (2,23 GB, nguồn figshare chính thức của DikeDataset):
+  https://ndownloader.figshare.com/files/12149696
+  Cách tải chính thức theo script của bộ dữ liệu: https://github.com/iosifache/DikeDataset/blob/main/others/scripts/get_files.sh
 - Các tệp mẫu độc trong `DuLieu/MalwareBazaar` chỉ phục vụ đối chiếu ngoài tập huấn luyện. Chỉ phân tích tĩnh, không thực thi trên máy thật.
