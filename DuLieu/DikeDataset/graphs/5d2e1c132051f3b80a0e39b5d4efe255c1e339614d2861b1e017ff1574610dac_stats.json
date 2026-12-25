@@ -1,0 +1,11 @@
+{
+  "pe_file": "5d2e1c132051f3b80a0e39b5d4efe255c1e339614d2861b1e017ff1574610dac.exe",
+  "arch": "AMD64",
+  "n_functions": 520,
+  "n_edges": 541,
+  "n_api_refs": 31,
+  "avg_blocks_per_func": 2.59,
+  "max_in_degree": 11,
+  "max_out_degree": 47,
+  "n_weakly_connected": 14
+}

@@ -1,0 +1,257 @@
+{
+  "configuration": {
+    "epochs": 22,
+    "patience": 6,
+    "max_nodes": 1536,
+    "hidden": 32,
+    "seed": 42,
+    "holdout_hash": []
+  },
+  "dataset": {
+    "labelled_hashes": 2000,
+    "usable_unique_graphs": 1393,
+    "duplicate_graphs_removed": 320,
+    "conflicting_label_graphs_removed": 0,
+    "external_graphs_removed": 0,
+    "external_hashes_reserved": [
+      "038a77df8b8e1409a2e765a955a2dccca199d378e3033ca75f60a4ffef6b812b",
+      "0d4391dff5042019739e753b18b7d79627ecc59e2c52b0ea681a484267f33004",
+      "13dcfd68b5448ffeb7b9b5478e99ca51a043bebca13fed9a76d27e846481460c",
+      "3519c802164ad7fbb26b86834083ecc83039f05fdd2915a8e54091461629b08a",
+      "44a87623911561a1a5f53672f48138e643b1f0e3af57a783da0039c58d87a8ed",
+      "4abeb178495d5cd8772566694e2ee0a3d940b666098993792ef366ce5e4b76d2",
+      "6dba2e48aacc9b2977159dd63f2d460cdf5781fec590e6b4fac04f6ace12f868",
+      "7c6066863737a01c8aa4c6dba34254652f68bcde5c069a86a1cccbae2dea0186",
+      "8177fde3398f2629cf39eda6ab047296a8521a375a3e310e3e0f333cc802edf6",
+      "82de969474a42b8180214095219fa488c130e7599e00a472b05f4534a469df86",
+      "9eaf987f2790faff354c8e405d7c09946924056707d1fe81bd3ce5a2c3f0133b",
+      "c64427e4d986d39dcb14903c96f5ff7ac5fff3f2be7471d15b398359737b1baf",
+      "d6fdf1eb8ee8d2156c32cd1ce115969bb2872fee098958f430c67824698ed306",
+      "d76ab244581f8b9cee157a334dafce5307a4ae0a3b76c86d7af9c1c4af8bd5f2",
+      "f698998f9d7f5d1fc1af783bb73759cb4469ba1167e40f106681a215014472a9"
+    ]
+  },
+  "split_counts": {
+    "train": {
+      "0": 522,
+      "1": 453
+    },
+    "validation": {
+      "0": 112,
+      "1": 97
+    },
+    "test": {
+      "0": 112,
+      "1": 97
+    }
+  },
+  "best_epoch": 3,
+  "internal_test": {
+    "accuracy": 0.9760765550239234,
+    "macro_f1": 0.9759687248476486,
+    "mcc": 0.9519825356899692,
+    "auc": 0.9931885125184094,
+    "malware_recall": 0.979381443298969,
+    "confusion_matrix": [
+      [
+        109,
+        3
+      ],
+      [
+        2,
+        95
+      ]
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.3366619172845131,
+      "validation": {
+        "accuracy": 0.937799043062201,
+        "macro_f1": 0.9377933466126337,
+        "mcc": 0.8828727460479713,
+        "auc": 0.9807621502209131,
+        "malware_recall": 1.0,
+        "confusion_matrix": [
+          [
+            99,
+            13
+          ],
+          [
+            0,
+            97
+          ]
+        ]
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 0.10734608749548594,
+      "validation": {
+        "accuracy": 0.9617224880382775,
+        "macro_f1": 0.9616795012834616,
+        "mcc": 0.926187415835316,
+        "auc": 0.982142857142857,
+        "malware_recall": 1.0,
+        "confusion_matrix": [
+          [
+            104,
+            8
+          ],
+          [
+            0,
+            97
+          ]
+        ]
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 0.09515647710897984,
+      "validation": {
+        "accuracy": 0.9856459330143541,
+        "macro_f1": 0.9855984564852884,
+        "mcc": 0.9716058136625455,
+        "auc": 0.9824189985272459,
+        "malware_recall": 1.0,
+        "confusion_matrix": [
+          [
+            109,
+            3
+          ],
+          [
+            0,
+            97
+          ]
+        ]
+      }
+    },
+    {
+      "epoch": 4,
+      "loss": 0.08337173855839632,
+      "validation": {
+        "accuracy": 0.9856459330143541,
+        "macro_f1": 0.9855984564852884,
+        "mcc": 0.9716058136625455,
+        "auc": 0.9842599410898379,
+        "malware_recall": 1.0,
+        "confusion_matrix": [
+          [
+            109,
+            3
+          ],
+          [
+            0,
+            97
+          ]
+        ]
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 0.08071181352703999,
+      "validation": {
+        "accuracy": 0.9856459330143541,
+        "macro_f1": 0.9855984564852884,
+        "mcc": 0.9716058136625455,
+        "auc": 0.9866531664212077,
+        "malware_recall": 1.0,
+        "confusion_matrix": [
+          [
+            109,
+            3
+          ],
+          [
+            0,
+            97
+          ]
+        ]
+      }
+    },
+    {
+      "epoch": 6,
+      "loss": 0.07483608576731804,
+      "validation": {
+        "accuracy": 0.9856459330143541,
+        "macro_f1": 0.9855984564852884,
+        "mcc": 0.9716058136625455,
+        "auc": 0.9893225331369662,
+        "malware_recall": 1.0,
+        "confusion_matrix": [
+          [
+            109,
+            3
+          ],
+          [
+            0,
+            97
+          ]
+        ]
+      }
+    },
+    {
+      "epoch": 7,
+      "loss": 0.07309241285690894,
+      "validation": {
+        "accuracy": 0.9808612440191388,
+        "macro_f1": 0.9808080808080808,
+        "mcc": 0.9623389117388302,
+        "auc": 0.9908873343151694,
+        "malware_recall": 1.0,
+        "confusion_matrix": [
+          [
+            108,
+            4
+          ],
+          [
+            0,
+            97
+          ]
+        ]
+      }
+    },
+    {
+      "epoch": 8,
+      "loss": 0.07643002494023396,
+      "validation": {
+        "accuracy": 0.9856459330143541,
+        "macro_f1": 0.9855984564852884,
+        "mcc": 0.9716058136625455,
+        "auc": 0.9918998527245949,
+        "malware_recall": 1.0,
+        "confusion_matrix": [
+          [
+            109,
+            3
+          ],
+          [
+            0,
+            97
+          ]
+        ]
+      }
+    },
+    {
+      "epoch": 9,
+      "loss": 0.07414723680951657,
+      "validation": {
+        "accuracy": 0.9808612440191388,
+        "macro_f1": 0.9808080808080808,
+        "mcc": 0.9623389117388302,
+        "auc": 0.9911634756995582,
+        "malware_recall": 1.0,
+        "confusion_matrix": [
+          [
+            108,
+            4
+          ],
+          [
+            0,
+            97
+          ]
+        ]
+      }
+    }
+  ]
+}

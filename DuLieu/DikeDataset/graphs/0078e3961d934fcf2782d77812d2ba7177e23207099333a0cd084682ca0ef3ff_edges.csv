@@ -1,0 +1,13 @@
+caller,callee,caller_name,callee_name
+0x401188,0x500048,_start,lstrcmpiA
+0x401188,0x500044,_start,GetPrivateProfileSectionA
+0x401188,0x40102d,_start,sub_40102d
+0x40102d,0x500040,sub_40102d,GetLongPathNameA
+0x40102d,0x500048,sub_40102d,lstrcmpiA
+0x40102d,0x500044,sub_40102d,GetPrivateProfileSectionA
+0x40102d,0x500030,sub_40102d,WaitForSingleObject
+0x40102d,0x601034,sub_40102d,UnresolvableCallTarget
+0x40102d,0x401188,sub_40102d,_start
+0x40102d,0x500038,sub_40102d,VirtualAllocEx
+0x40102d,0x601030,sub_40102d,UnresolvableJumpTarget
+0x401c12,0x40102d,sub_401c12,sub_40102d

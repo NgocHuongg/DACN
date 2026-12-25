@@ -1,0 +1,12 @@
+addr,name,size_bytes,n_blocks,n_callsites,n_api_calls,is_plt,is_sim,in_degree,out_degree,api_names
+0x401010,sub_401010,9119,825,249,249,0,0,3,8,FindResourceA;GetEnvironmentVariableA;QueryDosDeviceW;UnresolvableCallTarget;VirtualAllocEx;WaitForSingleObject
+0x4012a7,_start,59,4,1,1,0,0,1,2,GetEnvironmentVariableA
+0x401434,sub_401434,11,1,0,0,0,0,0,1,
+0x402ca0,sub_402ca0,1,1,0,0,0,0,0,1,
+0x500000,QueryDosDeviceW,0,1,0,0,0,1,1,0,
+0x500008,GetEnvironmentVariableA,0,1,0,0,0,1,2,0,
+0x500018,FindResourceA,0,1,0,0,0,1,1,0,
+0x50003c,WaitForSingleObject,0,1,0,0,0,1,1,0,
+0x500060,VirtualAllocEx,0,1,0,0,0,1,1,0,
+0x601030,UnresolvableJumpTarget,0,1,0,0,0,1,1,0,
+0x601034,UnresolvableCallTarget,0,1,0,0,0,1,1,0,

@@ -1,0 +1,13 @@
+caller,callee,caller_name,callee_name
+0x4012a7,0x500008,_start,GetEnvironmentVariableA
+0x4012a7,0x401010,_start,sub_401010
+0x401010,0x500008,sub_401010,GetEnvironmentVariableA
+0x401010,0x500000,sub_401010,QueryDosDeviceW
+0x401010,0x500018,sub_401010,FindResourceA
+0x401010,0x50003c,sub_401010,WaitForSingleObject
+0x401010,0x601034,sub_401010,UnresolvableCallTarget
+0x401010,0x500060,sub_401010,VirtualAllocEx
+0x401010,0x4012a7,sub_401010,_start
+0x401010,0x601030,sub_401010,UnresolvableJumpTarget
+0x401434,0x401010,sub_401434,sub_401010
+0x402ca0,0x401010,sub_402ca0,sub_401010

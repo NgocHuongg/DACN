@@ -1,0 +1,56 @@
+{
+  "doc": false,
+  "do_tin_cay": 0.8766220435500145,
+  "p_malicious": 0.1233779564499855,
+  "so_ham": 2035,
+  "so_canh": 4676,
+  "so_ham_gnn": 1536,
+  "fcg_fingerprint": "eecdeb8604f1585cffd016dbcba8883fe6a250dc32d587ede6246646aa5c73c6",
+  "sha256": "0d4391dff5042019739e753b18b7d79627ecc59e2c52b0ea681a484267f33004",
+  "kich_thuoc": 4762341,
+  "tep": "0d4391dff5042019739e753b18b7d79627ecc59e2c52b0ea681a484267f33004.exe",
+  "duong_dan": "/home/SeverusSnape/dacn/SanPham_Backup_GNN/pe_test/0d4391dff5042019739e753b18b7d79627ecc59e2c52b0ea681a484267f33004.exe",
+  "mo_hinh": {
+    "ten": "GraphSAGE + GATv2",
+    "checkpoint": "model.pt",
+    "kien_truc": "2 lớp GraphSAGE (32 chiều) → GATv2 (2 đầu) → mean/max pooling → Linear (2 lớp đầu ra)",
+    "tham_so": 7170,
+    "dac_trung": [
+      "size_bytes",
+      "n_blocks",
+      "n_callsites",
+      "n_api_calls",
+      "in_degree",
+      "out_degree",
+      "is_plt"
+    ],
+    "do_thi_chuan_hoa": 975,
+    "gioi_han_nut": 1536,
+    "nguong": 0.5,
+    "luong": [
+      [
+        "GraphSAGE 1",
+        "32 chiều / hàm"
+      ],
+      [
+        "GraphSAGE 2",
+        "32 chiều / hàm"
+      ],
+      [
+        "GATv2",
+        "2 đầu × 32 chiều"
+      ],
+      [
+        "Mean + Max",
+        "128 chiều / đồ thị"
+      ],
+      [
+        "Linear",
+        "2 điểm lớp"
+      ]
+    ]
+  },
+  "thoi_gian_giay": 11.09,
+  "ket_luan": "XẾP LÀNH",
+  "held_out_before_training": true
+}

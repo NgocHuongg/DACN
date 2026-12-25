@@ -1,0 +1,948 @@
+{
+  "model": "1b6b1eee0bd8f3d59cf6c106a07cc0267a3b7cd1d65c816ac7dcf38d14774930",
+  "rows": [
+    {
+      "doc": false,
+      "do_tin_cay": 0.9766042642295361,
+      "p_malicious": 0.023395735770463943,
+      "so_ham": 490,
+      "so_canh": 577,
+      "so_ham_gnn": 490,
+      "fcg_fingerprint": "f6693cf42d6f9a494308178ef9c31bd8735a255fa5e961fb8be6fd8ccb050fd2",
+      "do_thi": {
+        "tam": 62,
+        "nut": [
+          {
+            "id": 62,
+            "ten": "sub_4024a0",
+            "dia_chi": "0x4024a0",
+            "bac_vao": 21,
+            "bac_ra": 20,
+            "toa_do": [
+              0.008905442736408866,
+              0.006054527764269017
+            ]
+          },
+          {
+            "id": 393,
+            "ten": "sub_4050e0",
+            "dia_chi": "0x4050e0",
+            "bac_vao": 2,
+            "bac_ra": 12,
+            "toa_do": [
+              -0.3567148527177882,
+              -0.057303784862094975
+            ]
+          },
+          {
+            "id": 293,
+            "ten": "fprintf",
+            "dia_chi": "0x404f38",
+            "bac_vao": 12,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.5409215441711954,
+              -0.49037466566994936
+            ]
+          },
+          {
+            "id": 447,
+            "ten": "__iob_func",
+            "dia_chi": "0x5001b0",
+            "bac_vao": 12,
+            "bac_ra": 0,
+            "toa_do": [
+              0.4143533349513039,
+              -0.08073251615251535
+            ]
+          },
+          {
+            "id": 489,
+            "ten": "UnresolvableCallTarget",
+            "dia_chi": "0x601040",
+            "bac_vao": 10,
+            "bac_ra": 0,
+            "toa_do": [
+              -0.35927543674074996,
+              0.9720803782048025
+            ]
+          },
+          {
+            "id": 19,
+            "ten": "sub_401530",
+            "dia_chi": "0x401530",
+            "bac_vao": 5,
+            "bac_ra": 3,
+            "toa_do": [
+              -1.0,
+              -0.40625654600068545
+            ]
+          },
+          {
+            "id": 271,
+            "ten": "printf",
+            "dia_chi": "0x404ee0",
+            "bac_vao": 7,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.4449408502136196,
+              -0.9463896064912029
+            ]
+          },
+          {
+            "id": 109,
+            "ten": "sub_402bd0",
+            "dia_chi": "0x402bd0",
+            "bac_vao": 2,
+            "bac_ra": 4,
+            "toa_do": [
+              0.8339427783677571,
+              0.1640159887694657
+            ]
+          },
+          {
+            "id": 285,
+            "ten": "fwrite",
+            "dia_chi": "0x404f18",
+            "bac_vao": 6,
+            "bac_ra": 1,
+            "toa_do": [
+              0.8499078554510621,
+              -0.5979383008254084
+            ]
+          },
+          {
+            "id": 283,
+            "ten": "getenv",
+            "dia_chi": "0x404f10",
+            "bac_vao": 4,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.8551075273552552,
+              0.0577009922337414
+            ]
+          },
+          {
+            "id": 289,
+            "ten": "free",
+            "dia_chi": "0x404f28",
+            "bac_vao": 4,
+            "bac_ra": 1,
+            "toa_do": [
+              0.09489866870666745,
+              0.9877067035748442
+            ]
+          },
+          {
+            "id": 303,
+            "ten": "exit",
+            "dia_chi": "0x404f60",
+            "bac_vao": 4,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.4746578103297913,
+              0.4253190798426165
+            ]
+          },
+          {
+            "id": 112,
+            "ten": "sub_402c80",
+            "dia_chi": "0x402c80",
+            "bac_vao": 2,
+            "bac_ra": 2,
+            "toa_do": [
+              0.023158701698808994,
+              -0.9685207360109013
+            ]
+          },
+          {
+            "id": 60,
+            "ten": "sub_402360",
+            "dia_chi": "0x402360",
+            "bac_vao": 1,
+            "bac_ra": 3,
+            "toa_do": [
+              0.8532613556236633,
+              -0.2615151664723048
+            ]
+          },
+          {
+            "id": 83,
+            "ten": "tdsdump_open",
+            "dia_chi": "0x402b00",
+            "bac_vao": 2,
+            "bac_ra": 1,
+            "toa_do": [
+              0.49886690395798805,
+              0.8575615553517352
+            ]
+          },
+          {
+            "id": 251,
+            "ten": "sub_404e30",
+            "dia_chi": "0x404e30",
+            "bac_vao": 2,
+            "bac_ra": 1,
+            "toa_do": [
+              0.451461533361025,
+              -0.8998438920722617
+            ]
+          },
+          {
+            "id": 261,
+            "ten": "strerror",
+            "dia_chi": "0x404eb8",
+            "bac_vao": 2,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.871529091260007,
+              0.6370816550590012
+            ]
+          },
+          {
+            "id": 287,
+            "ten": "freopen",
+            "dia_chi": "0x404f20",
+            "bac_vao": 2,
+            "bac_ra": 1,
+            "toa_do": [
+              0.8743905379337211,
+              0.6013543337568487
+            ]
+          }
+        ],
+        "canh": [
+          [
+            393,
+            62
+          ],
+          [
+            393,
+            283
+          ],
+          [
+            393,
+            293
+          ],
+          [
+            393,
+            303
+          ],
+          [
+            393,
+            447
+          ],
+          [
+            109,
+            447
+          ],
+          [
+            60,
+            285
+          ],
+          [
+            60,
+            447
+          ],
+          [
+            62,
+            19
+          ],
+          [
+            62,
+            60
+          ],
+          [
+            62,
+            83
+          ],
+          [
+            62,
+            109
+          ],
+          [
+            62,
+            112
+          ],
+          [
+            62,
+            251
+          ],
+          [
+            62,
+            261
+          ],
+          [
+            62,
+            271
+          ],
+          [
+            62,
+            283
+          ],
+          [
+            62,
+            285
+          ],
+          [
+            62,
+            287
+          ],
+          [
+            62,
+            289
+          ],
+          [
+            62,
+            293
+          ],
+          [
+            62,
+            303
+          ],
+          [
+            62,
+            447
+          ],
+          [
+            62,
+            489
+          ]
+        ]
+      },
+      "sha256": "9eaf987f2790faff354c8e405d7c09946924056707d1fe81bd3ce5a2c3f0133b",
+      "kich_thuoc": 30208,
+      "tep": "freebcp.exe",
+      "duong_dan": "/home/SeverusSnape/dacn/SanPham_Backup_GNN/pe_test/freebcp.exe",
+      "mo_hinh": {
+        "ten": "GraphSAGE + GATv2",
+        "checkpoint": "model.pt",
+        "kien_truc": "2 lớp GraphSAGE (32 chiều) → GATv2 (2 đầu) → mean/max pooling trên hàm gọi API (toàn FCG nếu thiếu API) → Linear (2 lớp đầu ra)",
+        "tham_so": 14978,
+        "dac_trung": [
+          "unresolved",
+          "GetModuleHandle",
+          "GetCurrentProcess",
+          "GetLastError",
+          "UnhandledExceptionFilter",
+          "GetProcAddress",
+          "GetCurrentThreadId",
+          "QueryPerformanceCounter",
+          "GetCurrentProcessId",
+          "GetSystemTimeAsFileTime",
+          "GetTickCount",
+          "TerminateProcess",
+          "GetStartupInfo",
+          "Sleep",
+          "GetModuleFileName",
+          "exit",
+          "DeleteCriticalSection",
+          "memcpy",
+          "LeaveCriticalSection",
+          "EnterCriticalSection",
+          "SetUnhandledExceptionFilter",
+          "LoadLibrary",
+          "_initterm",
+          "_cexit",
+          "InitializeCriticalSection",
+          "WideCharToMultiByte",
+          "__set_app_type",
+          "VirtualQuery",
+          "_amsg_exit",
+          "WriteFile",
+          "MultiByteToWideChar",
+          "CloseHandle",
+          "TlsGetValue",
+          "GetStdHandle",
+          "VirtualProtect",
+          "GetCommandLine",
+          "malloc",
+          "free",
+          "HeapFree",
+          "HeapAlloc",
+          "__dllonexit",
+          "_lock",
+          "_unlock",
+          "ExitProcess",
+          "GetFileType",
+          "RtlCaptureContext",
+          "RtlLookupFunctionEntry",
+          "RtlVirtualUnwind",
+          "memset",
+          "HeapReAlloc",
+          "GetCPInfo",
+          "CreateFile",
+          "VirtualAlloc",
+          "GetEnvironmentStrings",
+          "SetLastError",
+          "FreeEnvironmentStrings",
+          "GetStringType",
+          "__getmainargs",
+          "RtlUnwind",
+          "LCMapString",
+          "VirtualFree",
+          "HeapCreate",
+          "SetHandleCount",
+          "GetACP",
+          "_exit",
+          "fprintf",
+          "strncmp",
+          "__iob_func",
+          "fwrite",
+          "strlen",
+          "abort",
+          "HeapDestroy",
+          "calloc",
+          "__setusermatherr",
+          "_XcptFilter",
+          "signal",
+          "GetVersionEx",
+          "?terminate@@YAXXZ",
+          "GetOEMCP",
+          "vfprintf",
+          "LocalFree",
+          "GetLocaleInfo",
+          "IsDebuggerPresent",
+          "RegOpenKeyEx",
+          "TlsSetValue",
+          "RtlAddFunctionTable",
+          "RegCloseKey",
+          "TlsFree",
+          "FreeLibrary",
+          "TlsAlloc",
+          "GetProcessHeap",
+          "__fastfail",
+          "_errno",
+          "HeapSize",
+          "WaitForSingleObject",
+          "_onexit",
+          "GetVersion",
+          "ReadFile",
+          "GetSystemInfo",
+          "fclose",
+          "SetFilePointer",
+          "RegQueryValueEx",
+          "FlushFileBuffers",
+          "CreateEvent",
+          "FormatMessage",
+          "RaiseException",
+          "GetFileAttributes",
+          "LoadLibraryEx",
+          "memmove",
+          "SetEvent",
+          "lstrlen",
+          "FindClose",
+          "__wgetmainargs",
+          "strchr",
+          "fflush",
+          "CoUninitialize",
+          "_initterm_e",
+          "DecodePointer",
+          "LoadIcon",
+          "_configthreadlocale",
+          "OutputDebugString",
+          "CoCreateInstance",
+          "EncodePointer",
+          "realloc",
+          "ShowWindow",
+          "SetStdHandle",
+          "GetConsoleMode",
+          "CreateThread",
+          "gimp_install_procedure"
+        ],
+        "do_thi_chuan_hoa": 975,
+        "gioi_han_nut": 1536,
+        "nguong": 0.20868529379367828,
+        "luong": [
+          [
+            "GraphSAGE 1",
+            "32 chiều / hàm"
+          ],
+          [
+            "GraphSAGE 2",
+            "32 chiều / hàm"
+          ],
+          [
+            "GATv2",
+            "2 đầu × 32 chiều"
+          ],
+          [
+            "Mean + Max",
+            "128 chiều / đồ thị"
+          ],
+          [
+            "Linear",
+            "2 điểm lớp"
+          ]
+        ]
+      },
+      "thoi_gian_giay": 3.44,
+      "ui": [
+        "freebcp.exe",
+        "XẾP LÀNH",
+        "2.34%",
+        "490",
+        "577",
+        "3.44"
+      ]
+    },
+    {
+      "doc": true,
+      "do_tin_cay": 0.9875290393829346,
+      "p_malicious": 0.9875290393829346,
+      "so_ham": 176,
+      "so_canh": 230,
+      "so_ham_gnn": 176,
+      "fcg_fingerprint": "e461fbc2650f2fe66857145791a06663810f68abb9513c242ed489806ac7396c",
+      "do_thi": {
+        "tam": 4,
+        "nut": [
+          {
+            "id": 4,
+            "ten": "sub_4014b0",
+            "dia_chi": "0x4014b0",
+            "bac_vao": 16,
+            "bac_ra": 1,
+            "toa_do": [
+              0.0008357672340985033,
+              0.005335503825796812
+            ]
+          },
+          {
+            "id": 41,
+            "ten": "sub_402094",
+            "dia_chi": "0x402094",
+            "bac_vao": 1,
+            "bac_ra": 8,
+            "toa_do": [
+              -0.520979048525454,
+              0.8872239592693727
+            ]
+          },
+          {
+            "id": 0,
+            "ten": "sub_401000",
+            "dia_chi": "0x401000",
+            "bac_vao": 1,
+            "bac_ra": 4,
+            "toa_do": [
+              0.21931736338591948,
+              0.9788442865099776
+            ]
+          },
+          {
+            "id": 174,
+            "ten": "UnresolvableJumpTarget",
+            "dia_chi": "0x601030",
+            "bac_vao": 2,
+            "bac_ra": 0,
+            "toa_do": [
+              0.6618613038834613,
+              -0.7419720112232004
+            ]
+          },
+          {
+            "id": 5,
+            "ten": "sub_40150b",
+            "dia_chi": "0x40150b",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.3511110027640838,
+              -0.9380068686038252
+            ]
+          },
+          {
+            "id": 6,
+            "ten": "sub_401549",
+            "dia_chi": "0x401549",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.9344168711559507,
+              0.3771434020618788
+            ]
+          },
+          {
+            "id": 7,
+            "ten": "sub_40156f",
+            "dia_chi": "0x40156f",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              0.626360836463727,
+              0.40183799520412583
+            ]
+          },
+          {
+            "id": 9,
+            "ten": "sub_40160f",
+            "dia_chi": "0x40160f",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              0.9729654768102877,
+              -0.2559958546598764
+            ]
+          },
+          {
+            "id": 10,
+            "ten": "sub_40161b",
+            "dia_chi": "0x40161b",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.7410048644285656,
+              -0.6662043221501881
+            ]
+          },
+          {
+            "id": 11,
+            "ten": "sub_40162d",
+            "dia_chi": "0x40162d",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.5445672476204059,
+              0.4562162306526732
+            ]
+          },
+          {
+            "id": 12,
+            "ten": "sub_401647",
+            "dia_chi": "0x401647",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.04048784170220641,
+              -0.6622315338390609
+            ]
+          },
+          {
+            "id": 13,
+            "ten": "sub_40166e",
+            "dia_chi": "0x40166e",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.642199969168233,
+              -0.2671279212642427
+            ]
+          },
+          {
+            "id": 14,
+            "ten": "sub_401679",
+            "dia_chi": "0x401679",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              0.6081494563967073,
+              0.7833971389220982
+            ]
+          },
+          {
+            "id": 15,
+            "ten": "sub_4016c5",
+            "dia_chi": "0x4016c5",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              -1.0,
+              -0.08944725020685122
+            ]
+          },
+          {
+            "id": 16,
+            "ten": "sub_4016ef",
+            "dia_chi": "0x4016ef",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              0.24349393315531745,
+              -0.9733709933809805
+            ]
+          },
+          {
+            "id": 18,
+            "ten": "sub_4017a7",
+            "dia_chi": "0x4017a7",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              0.5694655478331345,
+              -0.3090930632326831
+            ]
+          },
+          {
+            "id": 19,
+            "ten": "sub_4017b5",
+            "dia_chi": "0x4017b5",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              -0.10622337962941562,
+              0.7913378419841198
+            ]
+          },
+          {
+            "id": 20,
+            "ten": "sub_4017cb",
+            "dia_chi": "0x4017cb",
+            "bac_vao": 0,
+            "bac_ra": 1,
+            "toa_do": [
+              0.9785405398316638,
+              0.22211346013086586
+            ]
+          }
+        ],
+        "canh": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            174
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            41,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            20,
+            4
+          ]
+        ]
+      },
+      "sha256": "c64427e4d986d39dcb14903c96f5ff7ac5fff3f2be7471d15b398359737b1baf",
+      "kich_thuoc": 417792,
+      "tep": "016b7efb5cecc2b41dc7f1b7c7b7d7a3ccbc8757.exe",
+      "duong_dan": "/home/SeverusSnape/dacn/SanPham_Backup_GNN/pe_test/016b7efb5cecc2b41dc7f1b7c7b7d7a3ccbc8757.exe",
+      "mo_hinh": {
+        "ten": "GraphSAGE + GATv2",
+        "checkpoint": "model.pt",
+        "kien_truc": "2 lớp GraphSAGE (32 chiều) → GATv2 (2 đầu) → mean/max pooling trên hàm gọi API (toàn FCG nếu thiếu API) → Linear (2 lớp đầu ra)",
+        "tham_so": 14978,
+        "dac_trung": [
+          "unresolved",
+          "GetModuleHandle",
+          "GetCurrentProcess",
+          "GetLastError",
+          "UnhandledExceptionFilter",
+          "GetProcAddress",
+          "GetCurrentThreadId",
+          "QueryPerformanceCounter",
+          "GetCurrentProcessId",
+          "GetSystemTimeAsFileTime",
+          "GetTickCount",
+          "TerminateProcess",
+          "GetStartupInfo",
+          "Sleep",
+          "GetModuleFileName",
+          "exit",
+          "DeleteCriticalSection",
+          "memcpy",
+          "LeaveCriticalSection",
+          "EnterCriticalSection",
+          "SetUnhandledExceptionFilter",
+          "LoadLibrary",
+          "_initterm",
+          "_cexit",
+          "InitializeCriticalSection",
+          "WideCharToMultiByte",
+          "__set_app_type",
+          "VirtualQuery",
+          "_amsg_exit",
+          "WriteFile",
+          "MultiByteToWideChar",
+          "CloseHandle",
+          "TlsGetValue",
+          "GetStdHandle",
+          "VirtualProtect",
+          "GetCommandLine",
+          "malloc",
+          "free",
+          "HeapFree",
+          "HeapAlloc",
+          "__dllonexit",
+          "_lock",
+          "_unlock",
+          "ExitProcess",
+          "GetFileType",
+          "RtlCaptureContext",
+          "RtlLookupFunctionEntry",
+          "RtlVirtualUnwind",
+          "memset",
+          "HeapReAlloc",
+          "GetCPInfo",
+          "CreateFile",
+          "VirtualAlloc",
+          "GetEnvironmentStrings",
+          "SetLastError",
+          "FreeEnvironmentStrings",
+          "GetStringType",
+          "__getmainargs",
+          "RtlUnwind",
+          "LCMapString",
+          "VirtualFree",
+          "HeapCreate",
+          "SetHandleCount",
+          "GetACP",
+          "_exit",
+          "fprintf",
+          "strncmp",
+          "__iob_func",
+          "fwrite",
+          "strlen",
+          "abort",
+          "HeapDestroy",
+          "calloc",
+          "__setusermatherr",
+          "_XcptFilter",
+          "signal",
+          "GetVersionEx",
+          "?terminate@@YAXXZ",
+          "GetOEMCP",
+          "vfprintf",
+          "LocalFree",
+          "GetLocaleInfo",
+          "IsDebuggerPresent",
+          "RegOpenKeyEx",
+          "TlsSetValue",
+          "RtlAddFunctionTable",
+          "RegCloseKey",
+          "TlsFree",
+          "FreeLibrary",
+          "TlsAlloc",
+          "GetProcessHeap",
+          "__fastfail",
+          "_errno",
+          "HeapSize",
+          "WaitForSingleObject",
+          "_onexit",
+          "GetVersion",
+          "ReadFile",
+          "GetSystemInfo",
+          "fclose",
+          "SetFilePointer",
+          "RegQueryValueEx",
+          "FlushFileBuffers",
+          "CreateEvent",
+          "FormatMessage",
+          "RaiseException",
+          "GetFileAttributes",
+          "LoadLibraryEx",
+          "memmove",
+          "SetEvent",
+          "lstrlen",
+          "FindClose",
+          "__wgetmainargs",
+          "strchr",
+          "fflush",
+          "CoUninitialize",
+          "_initterm_e",
+          "DecodePointer",
+          "LoadIcon",
+          "_configthreadlocale",
+          "OutputDebugString",
+          "CoCreateInstance",
+          "EncodePointer",
+          "realloc",
+          "ShowWindow",
+          "SetStdHandle",
+          "GetConsoleMode",
+          "CreateThread",
+          "gimp_install_procedure"
+        ],
+        "do_thi_chuan_hoa": 975,
+        "gioi_han_nut": 1536,
+        "nguong": 0.20868529379367828,
+        "luong": [
+          [
+            "GraphSAGE 1",
+            "32 chiều / hàm"
+          ],
+          [
+            "GraphSAGE 2",
+            "32 chiều / hàm"
+          ],
+          [
+            "GATv2",
+            "2 đầu × 32 chiều"
+          ],
+          [
+            "Mean + Max",
+            "128 chiều / đồ thị"
+          ],
+          [
+            "Linear",
+            "2 điểm lớp"
+          ]
+        ]
+      },
+      "thoi_gian_giay": 3.76,
+      "ui": [
+        "016b7efb5cecc2b41dc7f1b7c7b7d7a3ccbc8757.exe",
+        "XẾP ĐỘC",
+        "98.75%",
+        "176",
+        "230",
+        "3.76"
+      ]
+    }
+  ],
+  "errors": []
+}

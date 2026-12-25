@@ -1,0 +1,11 @@
+addr,name,size_bytes,n_blocks,n_callsites,n_api_calls,is_plt,is_sim,in_degree,out_degree,api_names
+0x40102d,sub_40102d,3492,260,86,86,0,0,2,8,GetLongPathNameA;GetPrivateProfileSectionA;UnresolvableCallTarget;VirtualAllocEx;WaitForSingleObject;lstrcmpiA
+0x401188,_start,547,27,7,7,0,0,1,3,GetPrivateProfileSectionA;lstrcmpiA
+0x401c12,sub_401c12,11,1,0,0,0,0,0,1,
+0x500030,WaitForSingleObject,0,1,0,0,0,1,1,0,
+0x500038,VirtualAllocEx,0,1,0,0,0,1,1,0,
+0x500040,GetLongPathNameA,0,1,0,0,0,1,1,0,
+0x500044,GetPrivateProfileSectionA,0,1,0,0,0,1,2,0,
+0x500048,lstrcmpiA,0,1,0,0,0,1,2,0,
+0x601030,UnresolvableJumpTarget,0,1,0,0,0,1,1,0,
+0x601034,UnresolvableCallTarget,0,1,0,0,0,1,1,0,

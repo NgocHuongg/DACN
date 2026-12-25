@@ -1,0 +1,11 @@
+{
+  "pe_file": "c35b93062c34f4da040e06709d8f5dfa2a2568f391f0c83fd7658de803869c15.exe",
+  "arch": "X86",
+  "n_functions": 295,
+  "n_edges": 443,
+  "n_api_refs": 52,
+  "avg_blocks_per_func": 7.91,
+  "max_in_degree": 17,
+  "max_out_degree": 21,
+  "n_weakly_connected": 5
+}

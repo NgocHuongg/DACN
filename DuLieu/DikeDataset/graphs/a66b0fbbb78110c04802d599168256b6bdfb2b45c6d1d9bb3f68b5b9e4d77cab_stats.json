@@ -1,0 +1,11 @@
+{
+  "pe_file": "a66b0fbbb78110c04802d599168256b6bdfb2b45c6d1d9bb3f68b5b9e4d77cab.exe",
+  "arch": "X86",
+  "n_functions": 12,
+  "n_edges": 13,
+  "n_api_refs": 2,
+  "avg_blocks_per_func": 56.33,
+  "max_in_degree": 3,
+  "max_out_degree": 8,
+  "n_weakly_connected": 1
+}

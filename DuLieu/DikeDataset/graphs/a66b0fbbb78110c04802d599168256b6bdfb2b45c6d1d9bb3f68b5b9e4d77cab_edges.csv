@@ -1,0 +1,14 @@
+caller,callee,caller_name,callee_name
+0x401ff9,0x500044,_start,GetSystemTimeAsFileTime
+0x401ff9,0x401180,_start,sub_401180
+0x401179,0x401180,sub_401179,sub_401180
+0x401180,0x50006c,sub_401180,GetPrivateProfileSectionA
+0x401180,0x500020,sub_401180,GetLongPathNameA
+0x401180,0x500044,sub_401180,GetSystemTimeAsFileTime
+0x401180,0x500040,sub_401180,WaitForSingleObject
+0x401180,0x601034,sub_401180,UnresolvableCallTarget
+0x401180,0x401ff9,sub_401180,_start
+0x401180,0x500024,sub_401180,VirtualAllocEx
+0x401180,0x601030,sub_401180,UnresolvableJumpTarget
+0x401499,0x4014a0,sub_401499,sub_4014a0
+0x4014a0,0x401180,sub_4014a0,sub_401180

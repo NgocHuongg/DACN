@@ -1,0 +1,30 @@
+[
+  {
+    "sha256": "9eaf987f2790faff354c8e405d7c09946924056707d1fe81bd3ce5a2c3f0133b",
+    "label": 0,
+    "path": "/home/SeverusSnape/dacn/SanPham_Backup_GNN/pe_test/freebcp.exe",
+    "extraction": "angr in Kali",
+    "prediction": 0,
+    "p_malicious": 0.0011135113891214132,
+    "fcg_nodes": 490,
+    "fcg_edges": 577,
+    "gnn_nodes": 490,
+    "fcg_fingerprint": "3acb2e0343b298fa3d42268f56312cdb0188b31876ebefd398a4412a125710da",
+    "graph_overlaps_fit_or_validation": false,
+    "elapsed_seconds": 10.06
+  },
+  {
+    "sha256": "c64427e4d986d39dcb14903c96f5ff7ac5fff3f2be7471d15b398359737b1baf",
+    "label": 1,
+    "path": "/home/SeverusSnape/dacn/SanPham_Backup_GNN/pe_test/016b7efb5cecc2b41dc7f1b7c7b7d7a3ccbc8757.exe",
+    "extraction": "angr in Kali",
+    "prediction": 1,
+    "p_malicious": 0.9976038336753845,
+    "fcg_nodes": 176,
+    "fcg_edges": 230,
+    "gnn_nodes": 176,
+    "fcg_fingerprint": "d0760620fc00ee8e3be15562a5af11e858751ffdeb2ca0f4d487e8fa13efec37",
+    "graph_overlaps_fit_or_validation": false,
+    "elapsed_seconds": 2.78
+  }
+]

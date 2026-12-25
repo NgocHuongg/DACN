@@ -1,0 +1,23 @@
+{
+  "target_validation_fpr": 0.05,
+  "threshold": 0.20868529379367828,
+  "model": "1b6b1eee0bd8f3d59cf6c106a07cc0267a3b7cd1d65c816ac7dcf38d14774930",
+  "validation": {
+    "tn": 107,
+    "fp": 5,
+    "fn": 0,
+    "tp": 97,
+    "fpr": 0.044642857142857144,
+    "recall": 1.0,
+    "macro_f1": 0.976021660815493
+  },
+  "test": {
+    "tn": 104,
+    "fp": 8,
+    "fn": 0,
+    "tp": 97,
+    "fpr": 0.07142857142857142,
+    "recall": 1.0,
+    "macro_f1": 0.9616795012834616
+  }
+}

@@ -1,0 +1,3 @@
+addr,name,size_bytes,n_blocks,n_callsites,n_api_calls,is_plt,is_sim,in_degree,out_degree,api_names
+0x40a53e,_start,6,1,0,0,0,0,0,1,
+0x500000,_CorExeMain,0,1,0,0,0,1,1,0,

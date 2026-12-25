@@ -1,0 +1,16 @@
+caller,callee,caller_name,callee_name
+0x4024e1,0x500058,_start,GetLongPathNameA
+0x4024e1,0x401992,_start,sub_401992
+0x401992,0x500008,sub_401992,GetVersionExA
+0x401992,0x500058,sub_401992,GetLongPathNameA
+0x401992,0x50000c,sub_401992,GetPrivateProfileSectionA
+0x401992,0x500034,sub_401992,WaitForSingleObject
+0x401992,0x50003c,sub_401992,VirtualAllocEx
+0x401992,0x601034,sub_401992,UnresolvableCallTarget
+0x401992,0x4024e1,sub_401992,_start
+0x401992,0x601030,sub_401992,UnresolvableJumpTarget
+0x401b35,0x401b40,sub_401b35,sub_401b40
+0x401b40,0x500008,sub_401b40,GetVersionExA
+0x401b40,0x401992,sub_401b40,sub_401992
+0x401e5b,0x500008,sub_401e5b,GetVersionExA
+0x401e5b,0x401992,sub_401e5b,sub_401992

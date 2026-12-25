@@ -1,0 +1,11 @@
+{
+  "pe_file": "5b8e5fe397c19dfd958770176a2c526ed730867663b148483b7b9a1e3e23cace.exe",
+  "arch": "X86",
+  "n_functions": 338,
+  "n_edges": 523,
+  "n_api_refs": 61,
+  "avg_blocks_per_func": 8.46,
+  "max_in_degree": 17,
+  "max_out_degree": 21,
+  "n_weakly_connected": 3
+}
